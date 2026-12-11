@@ -1,0 +1,23 @@
+# build output
+build/
+*.o
+*.d
+*.map
+
+# python
+__pycache__/
+*.pyc
+.venv/
+local/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# local secrets & device dumps (never commit)
+*.bak
+work/
+backups/
+*.credentials
