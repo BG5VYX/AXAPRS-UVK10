@@ -1,3 +1,5 @@
+> **Author: BG5VYX** · GitHub: https://github.com/BG5VYX · Baseline: https://github.com/BG5VYX/UV-K10Pro-Firmware-Dev
+
 # 构建产物 / Build artifacts
 
 由本机 **arm-none-eabi-gcc 10.3.1** 从 TonTo v1.0.1（`4f0e608`）构建。

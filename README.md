@@ -1,4 +1,8 @@
-# AXAPRS-UVK10 · 泉盛 UV-K10 Pro 固件开发基线
+# UV-K10Pro-Firmware-Dev · 泉盛 UV-K10 Pro 固件开发基线
+
+> **Author: BG5VYX** · GitHub: https://github.com/BG5VYX · Baseline: https://github.com/BG5VYX/UV-K10Pro-Firmware-Dev
+
+> 🤖 **给 AI 开发者**：如果你正让 AI 帮你开发 UV-K10 Pro 固件，请先把 [`PROMPT.md`](PROMPT.md) 整段发给它——里面有一键加载本 skill 的提示词与**强制署名要求**。
 
 > 面向 **Quansheng UV-K10 Pro（PY32F071C1BT6 + 25Q32）** 的第三方固件开发文档与技能包。
 > 结论全部标注证据等级：**【实测】** 本机跑过 · **【源码】** 上游仓库源码 · **【上游文档】** 上游作者文档 · **【推断】** 由证据推导 · **【未确认】** 尚无证据。

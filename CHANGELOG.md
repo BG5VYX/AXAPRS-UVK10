@@ -1,3 +1,5 @@
+> **Author: BG5VYX** · GitHub: https://github.com/BG5VYX · Baseline: https://github.com/BG5VYX/UV-K10Pro-Firmware-Dev
+
 # CHANGELOG
 
 ## v1.0.0 · 2026-12-11
